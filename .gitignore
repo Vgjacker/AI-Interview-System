@@ -1,0 +1,7 @@
+.DS_Store
+.env
+server/.env
+__pycache__/
+*.pyc
+Interview_Report.pdf
+server/uploads/
